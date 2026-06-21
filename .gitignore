@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+.DS_Store
+*.local
+coverage
+.vite
+vite-dev*.log
+vite-http*.log
+api*.log
+.local-data
+.local-logs
+ledger_rows_*.json
